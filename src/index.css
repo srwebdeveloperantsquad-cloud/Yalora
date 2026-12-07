@@ -1,0 +1,6 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body{@apply bg-ivory text-plum font-sans antialiased}
+h1,h2,h3{@apply font-display font-normal}
+:focus-visible{outline:2px solid #401c36;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{scrollbar-width:none}
